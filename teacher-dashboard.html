@@ -21,7 +21,7 @@
     </style>
 </head>
 <body class="bg-gray-50">
-    <!-- Navigation -->
+    <!-- Navigation (لم يتغير) -->
     <nav class="bg-white shadow-lg fixed w-full top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
@@ -51,7 +51,7 @@
         </div>
     </nav>
 
-    <!-- Sidebar -->
+    <!-- Sidebar (لم يتغير) -->
     <div id="sidebar" class="sidebar fixed left-0 top-16 h-full w-64 bg-white shadow-lg z-30">
         <div class="p-4">
             <nav class="space-y-2">
@@ -107,7 +107,7 @@
         </div>
     </div>
 
-    <!-- Main Content -->
+    <!-- Main Content (لم يتغير) -->
     <div id="mainContent" class="main-content ml-64 pt-16">
         <!-- Welcome Header -->
         <div class="bg-gradient-to-r from-purple-600 to-blue-600 text-white p-8">
@@ -234,7 +234,7 @@
                     </div>
                 </div>
 
-                <!-- Recent Activity -->
+                <!-- Recent Activity (لم يتغير) -->
                 <div class="bg-white rounded-lg shadow p-6">
                     <h3 class="text-lg font-bold text-gray-900 mb-4">Recent Activity</h3>
                     <div class="space-y-4">
@@ -289,7 +289,7 @@
                 </div>
             </div>
 
-            <!-- Quick Actions -->
+            <!-- Quick Actions (لم يتغير) -->
             <div class="bg-white rounded-lg shadow p-6">
                 <h3 class="text-lg font-bold text-gray-900 mb-6">Quick Actions</h3>
                 <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
@@ -325,7 +325,11 @@
         </div>
     </div>
 
-    <script src="main.js"></script>
+    <!-- 💡 التعديل هنا 💡 -->
+    <script type="module">
+        import { initializeBackend } from './main.js';
+        document.addEventListener('DOMContentLoaded', initializeBackend);
+    </script>
     <script src="teacher-features.js"></script>
 </body>
 </html>

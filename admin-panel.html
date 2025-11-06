@@ -427,7 +427,11 @@
         </div>
     </div>
 
-    <script src="main.js"></script>
+    <!-- 💡 التعديل هنا لتبديل النوع إلى module 💡 -->
+    <script type="module">
+        import { initializeBackend } from './main.js';
+        document.addEventListener('DOMContentLoaded', initializeBackend);
+    </script>
     <script src="admin-features.js"></script>
 </body>
 </html>
